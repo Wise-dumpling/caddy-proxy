@@ -7,6 +7,7 @@ Shared Caddy reverse proxy for public apps on `kpvlab.org`.
 - `https://aerolog.kpvlab.org` -> `aerolog-frontend:80`
 - `https://aerolog.kpvlab.org/api/*` -> `aerolog-backend:8000`
 - `https://iching.kpvlab.org` -> `iching-webapp:8080`
+- `https://scan.kpvlab.org` -> `asset-scan-queue:8765`
 
 The proxy owns public ports `80` and `443` and joins the shared Docker network
 `caddy_proxy`. App compose stacks must join that network and should not publish

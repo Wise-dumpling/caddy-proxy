@@ -14,3 +14,8 @@ iching.kpvlab.org {
 	encode zstd gzip
 	reverse_proxy iching-webapp:8080
 }
+
+scan.kpvlab.org {
+	encode zstd gzip
+	reverse_proxy asset-scan-queue:8765
+}
